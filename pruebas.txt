@@ -1,0 +1,23 @@
+prueba registro:
+
+http://localhost:3000/auth/register
+
+{
+  "email": "callmedrift@correo.com",
+  "password": "123456",
+  "foto": "https://i1-c.pinimg.com/736x/c3/be/7f/c3be7f77e794ff2870314ad3f70e18bf.jpg",
+  "nombreCompleto": "Diego Suarez",
+  "telefono": "3001234567",
+  "cargo": "Ingeniero",
+  "tokenFCM": "token_fcm_del_dispositivo"
+}
+
+prueba login:
+
+http://localhost:3000/auth/login
+
+{
+  "email": "callmedrift@correo.com",
+  "password": "123456",
+  "tokenFCM": "token_fcm_del_dispositivo"
+}
